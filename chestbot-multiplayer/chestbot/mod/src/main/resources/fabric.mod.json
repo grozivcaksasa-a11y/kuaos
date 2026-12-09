@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "chestbot",
+  "version": "${version}",
+  "name": "ChestBot",
+  "description": "Ходит от сундука к сундуку и забирает лут. Работает в одиночном мире и на серверах.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.chestbot.ChestBotClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
